@@ -1,5 +1,7 @@
 # Data and code: male-specific meta-analysis of ACL injury-prevention biomechanics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25722214.svg)](https://doi.org/10.5281/zenodo.25722214)
+
 Data and analysis code for the systematic review and meta-analysis
 *The Effect of Injury Prevention Methods on the Biomechanical Metrics Related to Anterior Cruciate Ligament Injuries in Males: A Systematic Review and Meta-analysis* (PROSPERO CRD42024628613).
 
@@ -45,4 +47,4 @@ from published studies; no individual participant data are included.
 
 ## Citation
 
-See `CITATION.cff`.
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25722214. See `CITATION.cff`.
