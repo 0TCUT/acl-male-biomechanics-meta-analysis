@@ -3,6 +3,7 @@ message: "If you use these data or code, please cite the associated article."
 title: "Data and code: The Effect of Injury Prevention Methods on the Biomechanical Metrics Related to Anterior Cruciate Ligament Injuries in Males: A Systematic Review and Meta-analysis"
 type: dataset
 repository-code: "https://github.com/0TCUT/acl-male-biomechanics-meta-analysis"
+doi: "10.5281/zenodo.25722214"
 license: CC-BY-4.0
 date-released: 2026-12-28
 version: "1.0.0"
