@@ -1,0 +1,50 @@
+{
+  "title": "Data and code: The Effect of Injury Prevention Methods on the Biomechanical Metrics Related to Anterior Cruciate Ligament Injuries in Males: A Systematic Review and Meta-analysis",
+  "upload_type": "dataset",
+  "description": "Data and analysis code for a systematic review and meta-analysis of controlled trials examining whether prevention-oriented interventions change three-dimensional knee mechanics and ground reaction forces in healthy adult men during landing and cutting (PROSPERO CRD42024628613). ACL_Male_Meta_Analysis_Data.xlsx contains all 93 male-specific extracted rows with source citation, table and page, and the cohort-level dataset (8 cohorts, 194 men) with pooled, subgroup, sensitivity and leave-one-cohort-out results. run_meta_analysis.py reproduces every reported estimate and forest plot.",
+  "creators": [
+    {
+      "name": "Huang, Tianchen",
+      "affiliation": "College of Aviation Physical Education, Civil Aviation Flight University of China; Department of Life Sciences, Graduate School of Arts and Sciences, The University of Tokyo"
+    },
+    {
+      "name": "Mao, Lizhi",
+      "affiliation": "College of Physical Education and Health, Wenzhou University"
+    },
+    {
+      "name": "Wu, Rongmei",
+      "affiliation": "Faculty of Sports Science, Ningbo University"
+    },
+    {
+      "name": "Lin, Ruiji",
+      "affiliation": "College of Physical Education and Health, Wenzhou University"
+    },
+    {
+      "name": "He, Yuqi",
+      "affiliation": "College of Physical Education and Health, Wenzhou University; Faculty of Sports Science, Huaqiao University"
+    },
+    {
+      "name": "Ruan, Mianfang",
+      "affiliation": "College of Physical Education and Health, Wenzhou University"
+    },
+    {
+      "name": "Yang, Mingliang",
+      "affiliation": "College of Aviation Physical Education, Civil Aviation Flight University of China"
+    },
+    {
+      "name": "Takeshita, Daisuke",
+      "affiliation": "Department of Life Sciences, Graduate School of Arts and Sciences, The University of Tokyo"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "anterior cruciate ligament",
+    "injury prevention",
+    "biomechanics",
+    "landing",
+    "meta-analysis",
+    "men"
+  ],
+  "version": "1.0.0"
+}
