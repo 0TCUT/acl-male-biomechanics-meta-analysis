@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the associated article."
+title: "Data and code: The Effect of Injury Prevention Methods on the Biomechanical Metrics Related to Anterior Cruciate Ligament Injuries in Males: A Systematic Review and Meta-analysis"
+type: dataset
+repository-code: "https://github.com/0TCUT/acl-male-biomechanics-meta-analysis"
+license: CC-BY-4.0
+date-released: 2026-12-28
+version: "1.0.0"
+keywords:
+  - anterior cruciate ligament
+  - injury prevention
+  - biomechanics
+  - meta-analysis
+  - men
+authors:
+  - family-names: Huang
+    given-names: Tianchen
+  - family-names: Mao
+    given-names: Lizhi
+  - family-names: Wu
+    given-names: Rongmei
+  - family-names: Lin
+    given-names: Ruiji
+  - family-names: He
+    given-names: Yuqi
+  - family-names: Ruan
+    given-names: Mianfang
+  - family-names: Yang
+    given-names: Mingliang
+  - family-names: Takeshita
+    given-names: Daisuke
